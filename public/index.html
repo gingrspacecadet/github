@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MiniRepo Explorer</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>MiniRepo Explorer</h1>
+    <input id="search" placeholder="Search repos..." />
+  </header>
+
+  <main>
+    <aside id="repo-list" class="pane">
+      <h2>Repositories</h2>
+      <ul id="repos"></ul>
+    </aside>
+
+    <section id="file-view" class="pane">
+      <h2 id="file-title">Select a file</h2>
+      <div id="file-content" class="content"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Built with Cloudflare Workers demo</small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
